@@ -19,6 +19,33 @@ ul{
     display: flex;
     gap: 20px;
 }
+.list a:hover{
+    color: red;
+}
+.section2 a:hover{
+    color: red;
+}
+
+.section3 img:hover{
+    /* transform: scale(1.1); */
+       filter: brightness(20%);
+        transform: scale(1.05);
+
+}
+.card-text{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: red;
+   
+}
+.card-text h3{
+    font-size: 30px;
+    font-weight: 600;
+}
+
+
 li{
     list-style:none;
 }
@@ -27,26 +54,30 @@ a{
     color: #222;
 }
 .section1{
-    margin: 40px;
-    padding: 60px;
+    margin: 50px;
+    padding: 50px;
     height: 50px;
     width: 40%;
     display: block;
+    margin-left: 170px;
 
+    
 }
 #solutions{
     color: red;
    font-family: Arial, Helvetica, sans-serif;
+   font-size: 50px;
 }
 .section2{
-    margin: 40px;
+    margin: -40px;
     padding: 60px;
+   
 }
 .section3{
     padding: 10px;
     margin: 10px;
     display: flex;
-    flex-wrap: wrap;/*Jagah khatam hone par next boxes ko next line mein bhejta hai.*/
+    flex-wrap: wrap;
     gap: 30px;
     justify-items: center;
     justify-content: center;
@@ -56,39 +87,54 @@ a{
     width: 350px;
     height: 540px;
 }
-.section4{
-    margin: 20px;
-    padding: 50px;
+
+.section7{
+    display: flex;
+    justify-content: space-between;
+    padding: 55px 0;
+    background-color: black;
+    color: #fff;
+    height: 95px;
 }
-.section4 p{
-    margin-top: 5px;
-    width: 520px;
+.footer-content{
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    /* padding: 0 25px; */
+}
+.footer-social {
+    display: flex;
+    gap: 25px;
+    margin: 0 auto;
+}
+
+.footer-social a {
+    color: #777;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.footer-social a:hover {
+    color: white;
 }
 .services{
-  margin: 20px;
-  padding: 20px;
-    gap: 20px;
-    width: 33%;
-    border: 2px solid black;
-    border-radius: 20px;
-    
+    width: 300px;
+    line-height: 1.5;
+    margin: 50px;
 }
-.service p {
-    color: #777;
-    font-size: 17px;
-    font-family: Arial, Helvetica, sans-serif;
-}
-.service h3 {
-    color: #777;
-    font-size: 17px;
-    font-family: Arial, Helvetica, sans-serif;
-}
-.ser{
-    padding: 10px;
-    margin: 10px;
+.main-serrvices{
+    margin: 50px;
     display: flex;
-    flex-wrap: wrap;/*Jagah khatam hone par next boxes ko next line mein bhejta hai.*/
-    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: space-around;
     justify-items: center;
-    justify-content: center;
+    gap:10px;
+}
+.hero{
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.section2-main{
+    margin-left: 190px;
+ 
 }
