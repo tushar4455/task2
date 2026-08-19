@@ -138,3 +138,7 @@ a{
     margin-left: 190px;
  
 }
+.footer-social i:hover{
+    background-colorp:red;
+    color: red;
+}
